@@ -77,7 +77,7 @@ h1 { margin: 0; line-height: 0; }
   .title { position: relative; margin-bottom: 20px; }
   .logo { width: 300px; }
   .langs { position: absolute; top: 0; right: 0; }
-  .top .status { text-align: center; }
+  .top .status, .actions .hint { text-align: center; text-wrap: balance; }
 }
 .status {
   margin: 0;
