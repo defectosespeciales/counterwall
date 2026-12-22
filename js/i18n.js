@@ -29,6 +29,8 @@ function createCounterwallI18n() {
       newGame: 'New game',
       undo: 'Undo',
       rules: 'Rules',
+      codeLicense: 'Code GPL-3.0',
+      artLicense: 'Graphics CC BY-NC 4.0',
 
       rulesTitle: 'How to play',
       goalName: 'Goal.',
@@ -90,6 +92,8 @@ function createCounterwallI18n() {
       newGame: 'Nueva partida',
       undo: 'Deshacer',
       rules: 'Reglas',
+      codeLicense: 'Código GPL-3.0',
+      artLicense: 'Gráficos CC BY-NC 4.0',
 
       rulesTitle: 'Cómo se juega',
       goalName: 'Objetivo.',
