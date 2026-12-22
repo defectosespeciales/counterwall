@@ -24,3 +24,15 @@ Juego de Hombre contra IA inspirado en Quoridor. JavaScript puro, sin servidor n
 | `tests/` | Pruebas de reglas y de niveles: `node --test` |
 
 La fuerza de cada nivel se ajusta en `LEVELS`, al principio de `js/ai.js`.
+
+## Licencia
+
+Copyright (C) 2026 defectosespeciales
+
+El juego es software libre: puedes redistribuirlo y modificarlo según la [GNU General Public License, versión 3](LICENSE) (`GPL-3.0-only`). Se distribuye sin ninguna garantía.
+
+**El nombre y el logotipo van aparte.** La GPL no cubre el nombre «Counterwall» ni el logotipo (`img/logo.svg`, y la imagen `img/share.png`, que lo contiene): todos los derechos reservados. Si publicas tu propia versión, ponle otro nombre y otro logotipo. Sí puedes decir que está basada en Counterwall.
+
+### License
+
+The game is free software under the [GNU General Public License, version 3 only](LICENSE), with no warranty. **The name "Counterwall" and the logo (`img/logo.svg`, and `img/share.png`, which contains it) are not covered by the GPL: all rights reserved.** If you publish your own version, give it a different name and logo. You may say that it is based on Counterwall.
