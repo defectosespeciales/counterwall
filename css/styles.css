@@ -63,14 +63,14 @@ h1 { margin: 0; line-height: 0; }
 .langs button { min-width: 44px; padding: 8px; border: 0; color: var(--ink-soft); }
 .langs [aria-pressed="true"] { color: var(--ink); text-decoration: underline 3px; text-underline-offset: 6px; }
 @media (max-width: 859px) {
-  /* El logotipo a la izquierda; a su derecha, EN/ES arriba y el turno abajo.
+  /* El logotipo a la izquierda; a su derecha, EN/ES en la esquina y el turno centrado debajo.
      Al turno le caben dos líneas, así que el tablero no se mueve al cambiar el texto */
   .top { display: grid; grid-template: "logo langs" auto "logo status" 1fr / auto 1fr; column-gap: 12px; }
   .title { display: contents; }
   h1 { grid-area: logo; }
   .logo { width: clamp(152px, 46vw, 190px); }
   .langs { grid-area: langs; justify-self: end; margin: -8px -10px 0 0; }
-  .top .status { grid-area: status; align-self: end; text-align: right; font-size: clamp(1.25rem, 6.2vw, 1.75rem); }
+  .top .status { grid-area: status; align-self: center; text-align: center; font-size: clamp(1.25rem, 6.2vw, 1.75rem); }
 }
 @media (min-width: 860px) {
   /* El logotipo ocupa todo el panel y EN/ES va en su esquina libre, junto al icono */
