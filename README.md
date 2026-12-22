@@ -27,8 +27,6 @@ La fuerza de cada nivel se ajusta en `LEVELS`, al principio de `js/ai.js`.
 
 ## Licencia
 
-Autor: DFX
+Copyright (c) 2026 DFX
 
-© 2026 DFX. Todos los derechos reservados. Incluye el código, los gráficos, el nombre «Counterwall» y el logotipo. Las condiciones están en [LICENSE](LICENSE).
-
-© 2026 DFX. All rights reserved. This covers the code, the graphics, the name "Counterwall" and the logo. See [LICENSE](LICENSE) for the terms.
+Las condiciones de uso están en [LICENSE](LICENSE), en español e inglés. / The terms of use are in [LICENSE](LICENSE), in Spanish and English.
