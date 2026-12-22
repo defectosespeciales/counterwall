@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="148 92 1050 566" width="1050" height="566">
+  <!-- Letras trazadas a mano: no dependen de ninguna fuente instalada -->
+  <g stroke="#1b262b" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Rejilla -->
+    <g fill="none" stroke-width="6">
+      <path d="M529 191.500L664 113.500Q672 109 680 113.500L815 191.500Q823 196 815 200.500L680 278.500Q672 283 664 278.500L529 200.500Q521 196 529 191.500Z"/>
+      <path d="M538 230L731 118M576 252L769 140M614 274L807 162"/>
+      <path d="M538 162L731 274M576 140L769 252M614 118L807 230"/>
+    </g>
+    <!-- Peón azul, detrás del muro -->
+    <path fill="#87cfe8" stroke-width="6" d="M711 121A12.500 12.500 0 1 1 725 121C725 133 729 141 734 149C738 157 728 161 718 161C708 161 698 157 702 149C707 141 711 133 711 121Z"/>
+    <!-- Muro: dos tramos azules y uno naranja -->
+    <g stroke-width="5">
+      <path fill="#87cfe8" d="M586 130L639 160V196L586 166Z"/>
+      <path fill="#87cfe8" d="M639 160L692 190V226L639 196Z"/>
+      <path fill="#e57b50" d="M692 190L745 220V256L692 226Z"/>
+      <path fill="#b9552d" d="M745 220L759 212V248L745 256Z"/>
+      <path fill="#ffffff" d="M586 130L600 122L653 152L639 160Z"/>
+      <path fill="#ffffff" d="M639 160L653 152L706 182L692 190Z"/>
+      <path fill="#ffb797" d="M692 190L706 182L759 212L745 220Z"/>
+    </g>
+    <!-- Peón naranja, delante -->
+    <path fill="#e57b50" stroke-width="6" d="M619 202A12.500 12.500 0 1 1 633 202C633 214 637 222 642 230C646 238 636 242 626 242C616 242 606 238 610 230C615 222 619 214 619 202Z"/>
+
+    <g stroke-width="14" fill-rule="evenodd" style="paint-order:stroke">
+      <g fill="#87cfe8">
+        <path d="M290 354A73 73 0 1 0 290 445L264 421A37 37 0 1 1 264 378Z"/>
+        <path d="M304 399.500A76 73 0 1 1 456 399.500A76 73 0 1 1 304 399.500ZM341 399.500A39 38 0 1 0 419 399.500A39 38 0 1 0 341 399.500Z"/>
+        <path d="M478 328H515V406A27.500 31 0 0 0 570 406V328H606V408A64 65 0 0 1 478 408Z"/>
+        <path d="M634 328H665L730 409V328H765V471H735L670 390V471H634Z"/>
+        <path d="M786 328H906V360H864V471H827V360H786Z"/>
+        <path d="M926 328H1037V359H963V384H1028V415H963V440H1037V471H926Z"/>
+        <path d="M1061 328H1127C1164 328 1185 347 1185 379C1185 402 1174 418 1155 426L1187 471H1147L1120 432H1098V471H1061ZM1098 359V401H1125C1140 401 1147 393 1147 380C1147 367 1140 359 1125 359Z"/>
+      </g>
+      <g fill="#e57b50">
+        <path d="M368 504H406L434 594L464 504H498L527 594L556 504H590L543 647H505L479 565L451 647H413Z"/>
+        <path d="M638 504H675L733 647H694L683 619H628L617 647H580ZM655.500 547L639 590H672Z"/>
+        <path d="M752 504H788V617H854V647H752Z"/>
+        <path d="M876 504H912V617H978V647H876Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

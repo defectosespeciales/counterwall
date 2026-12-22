@@ -1,0 +1,17 @@
+# Sistema y editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Configuración local y datos privados
+.claude/
+.env
+.env.*
+
+# Temporales
+node_modules/
+*.log
+*.tmp
+*.bak
