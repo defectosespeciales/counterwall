@@ -27,6 +27,6 @@ La fuerza de cada nivel se ajusta en `LEVELS`, al principio de `js/ai.js`.
 
 ## Licencia
 
-Copyright (c) 2026 DFX
+© DFX 2026
 
 Las condiciones de uso están en [LICENSE](LICENSE), en español e inglés. / The terms of use are in [LICENSE](LICENSE), in Spanish and English.
