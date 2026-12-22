@@ -27,18 +27,8 @@ La fuerza de cada nivel se ajusta en `LEVELS`, al principio de `js/ai.js`.
 
 ## Licencia
 
-**DFX · Código GPL-3.0 · Gráficos CC BY-NC 4.0**
+Autor: DFX
 
-Copyright (C) 2026 DFX
+© 2026 DFX. Todos los derechos reservados. Incluye el código, los gráficos, el nombre «Counterwall» y el logotipo. Las condiciones están en [LICENSE](LICENSE).
 
-- **Código:** [GNU General Public License, versión 3](LICENSE) (`GPL-3.0-only`), sin ninguna garantía. Incluye el código que dibuja el tablero, las piezas y el final de partida.
-- **Gráficos:** [Creative Commons Atribución-NoComercial 4.0 Internacional](licenses/CC-BY-NC-4.0.txt) (`CC-BY-NC-4.0`). Son las imágenes del juego: el aspecto del tablero, las piezas y el final de partida en capturas, vídeos o dibujos sacados de él. El código que las genera sigue bajo la GPL.
-- **Nombre y logotipo, aparte:** ninguna de las dos licencias cubre el nombre «Counterwall» ni el logotipo (`img/logo.svg`, también cuando aparece en `img/share.png`). Todos los derechos reservados. Si publicas tu propia versión, ponle otro nombre y otro logotipo; sí puedes decir que está basada en Counterwall.
-
-### License
-
-**DFX · Code GPL-3.0 · Graphics CC BY-NC 4.0**
-
-- **Code:** [GNU General Public License, version 3 only](LICENSE), with no warranty. This includes the code that draws the board, the pieces and the end of the game.
-- **Graphics:** [Creative Commons Attribution-NonCommercial 4.0 International](licenses/CC-BY-NC-4.0.txt). These are the game's images: the look of the board, the pieces and the end of the game in screenshots, videos or drawings taken from it. The code that generates them remains under the GPL.
-- **Name and logo, separate:** neither license covers the name "Counterwall" or the logo (`img/logo.svg`, also where it appears in `img/share.png`). All rights reserved. If you publish your own version, give it a different name and logo; you may say that it is based on Counterwall.
+© 2026 DFX. All rights reserved. This covers the code, the graphics, the name "Counterwall" and the logo. See [LICENSE](LICENSE) for the terms.
