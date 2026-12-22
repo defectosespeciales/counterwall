@@ -122,8 +122,6 @@ button.primary:hover:not(:disabled), .modes [aria-pressed="true"]:hover:not(:dis
 .row button { flex: 1 1 auto; }
 
 .credits { margin: 0; color: var(--ink-soft); font-size: .8125rem; text-align: center; }
-.credits a { display: inline-block; padding: 4px 0; color: inherit; text-underline-offset: 3px; }
-.credits a:hover { color: var(--ink); }
 /* En pantallas bajas el panel se aprieta para que los créditos no saquen barra de desplazamiento */
 @media (min-width: 860px) and (max-height: 820px) {
   .game { row-gap: 18px; }
